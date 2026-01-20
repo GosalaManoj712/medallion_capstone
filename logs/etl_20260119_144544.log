@@ -1,0 +1,4 @@
+2026-01-19 14:45:44,552 - INFO - 🚀 ETL Pipeline Started
+2026-01-19 14:45:44,552 - INFO - ▶️ Running load_bronze.py ...
+2026-01-19 14:45:50,975 - INFO - ✅ load_bronze.py completed successfully.
+2026-01-19 14:45:50,975 - INFO - 🎯 ETL Pipeline Completed

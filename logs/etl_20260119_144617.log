@@ -1,0 +1,4 @@
+2026-01-19 14:46:17,043 - INFO - 🚀 ETL Pipeline Started
+2026-01-19 14:46:17,043 - INFO - ▶️ Running build_gold.py ...
+2026-01-19 14:46:19,367 - INFO - ✅ build_gold.py completed successfully.
+2026-01-19 14:46:19,367 - INFO - 🎯 ETL Pipeline Completed
